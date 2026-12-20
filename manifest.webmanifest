@@ -1,0 +1,20 @@
+{
+  "name": "TravelMe — Digitaler Reise-Katalog",
+  "short_name": "TravelMe",
+  "description": "TravelMe — Schlichter, mobiler Reise-Katalog im Washi-Editorial-Stil (Guatemala 2027 · 21 Tage / 20 Nächte).",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FDF7E7",
+  "theme_color": "#FDF7E7",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

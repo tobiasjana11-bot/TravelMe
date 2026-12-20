@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="TravelMe App Icon">
+  <rect width="512" height="512" rx="112" fill="#FDF7E7" />
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="#1C2440" stroke-width="18" />
+  <circle cx="268" cy="268" r="158" fill="#1C2440" />
+  <circle cx="252" cy="252" r="158" fill="#E5A93B" stroke="#1C2440" stroke-width="18" />
+  <text x="252" y="232" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="126" font-weight="900" letter-spacing="-4" fill="#1C2440">TM</text>
+  <line x1="164" y1="260" x2="340" y2="260" stroke="#1C2440" stroke-width="12" stroke-linecap="round" />
+  <text x="252" y="314" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="38" font-weight="900" letter-spacing="3" fill="#1C2440">TRAVELME</text>
+</svg>
