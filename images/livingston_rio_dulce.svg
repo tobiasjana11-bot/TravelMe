@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Siebdruck-Plakat: Bootsfahrt durch die tropische Schlucht des Río Dulce nach Livingston">
+  <title>Livingston &amp; Río Dulce — Washi-Siebdruck-Plakat</title>
+  <!-- Washi-Himmel -->
+  <rect width="800" height="500" fill="#FDF7E7" />
+
+  <!-- Horizontale Torinoko-Himmelsbänder (Siebdruck-Schichten) -->
+  <rect x="0" y="0" width="800" height="120" fill="#F5EEDB" />
+  <rect x="0" y="138" width="800" height="26" fill="#F5EEDB" />
+  <rect x="0" y="182" width="800" height="14" fill="#F5EEDB" />
+
+  <!-- Karashi-Sonne mit Kachi-Kontur -->
+  <circle cx="400" cy="146" r="76" fill="#E5A93B" stroke="#1C2440" stroke-width="3" />
+  <circle cx="400" cy="146" r="62" fill="none" stroke="#FDF7E7" stroke-width="2" stroke-dasharray="6 6" />
+
+  <!-- Ferne Dschungel-Silhouetten am Horizont -->
+  <path d="M 190 282 Q 250 220 315 248 Q 365 212 400 238 Q 450 214 505 246 Q 565 218 615 282 Z" fill="#E4D6B5" stroke="#1C2440" stroke-width="2.5" />
+
+  <!-- Linke Schluchtwand des Río Dulce (Tokiwa) -->
+  <path d="M 0 72 L 95 96 L 176 156 L 245 215 L 310 278 L 328 312 L 0 312 Z" fill="#1E5650" stroke="#1C2440" stroke-width="3" stroke-linejoin="round" />
+  <path d="M 0 135 L 82 152 L 154 202 L 222 252 L 272 312 L 0 312 Z" fill="#16403B" stroke="#1C2440" stroke-width="2.5" stroke-linejoin="round" />
+  <!-- Fels-Schraffur links -->
+  <path d="M 46 168 L 78 265 M 118 206 L 146 286 M 186 244 L 204 298" stroke="#FDF7E7" stroke-width="2" stroke-linecap="round" opacity="0.5" />
+
+  <!-- Rechte Schluchtwand des Río Dulce (Tokiwa) -->
+  <path d="M 800 58 L 692 92 L 606 162 L 538 224 L 478 282 L 462 312 L 800 312 Z" fill="#1E5650" stroke="#1C2440" stroke-width="3" stroke-linejoin="round" />
+  <path d="M 800 128 L 714 150 L 634 206 L 568 258 L 518 312 L 800 312 Z" fill="#16403B" stroke="#1C2440" stroke-width="2.5" stroke-linejoin="round" />
+  <!-- Fels-Schraffur rechts -->
+  <path d="M 744 166 L 716 266 M 672 208 L 642 288 M 604 252 L 584 298" stroke="#FDF7E7" stroke-width="2" stroke-linecap="round" opacity="0.5" />
+
+  <!-- Palmen-Silhouetten links -->
+  <g stroke="#1C2440" stroke-width="2.5" fill="#1C2440" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 84 196 Q 94 148 118 118" fill="none" stroke-width="5" />
+    <path d="M 118 118 Q 84 102 62 118 Q 88 118 118 118 Z" />
+    <path d="M 118 118 Q 102 84 82 80 Q 104 98 118 118 Z" />
+    <path d="M 118 118 Q 142 84 166 94 Q 140 104 118 118 Z" />
+    <path d="M 118 118 Q 154 114 174 134 Q 144 124 118 118 Z" />
+  </g>
+
+  <!-- Palmen-Silhouetten rechts -->
+  <g stroke="#1C2440" stroke-width="2.5" fill="#1C2440" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 712 184 Q 700 132 674 102" fill="none" stroke-width="5" />
+    <path d="M 674 102 Q 708 86 732 104 Q 704 102 674 102 Z" />
+    <path d="M 674 102 Q 690 68 714 66 Q 688 82 674 102 Z" />
+    <path d="M 674 102 Q 644 72 620 86 Q 648 92 674 102 Z" />
+    <path d="M 674 102 Q 636 102 618 122 Q 648 112 674 102 Z" />
+  </g>
+
+  <!-- Seevögel über der Schlucht -->
+  <g fill="none" stroke="#1C2440" stroke-width="2.5" stroke-linecap="round">
+    <path d="M 272 108 Q 282 98 292 108 Q 302 98 312 108" />
+    <path d="M 508 92 Q 516 84 524 92 Q 532 84 540 92" />
+    <path d="M 468 126 Q 474 120 480 126 Q 486 120 492 126" />
+  </g>
+
+  <!-- Flussfläche Río Dulce -->
+  <rect x="0" y="310" width="800" height="190" fill="#1C2440" />
+  <!-- Fluss-Spiegelung der Sonne in Karashi -->
+  <polygon points="348,310 452,310 510,500 290,500" fill="#2A375E" />
+  <rect x="364" y="324" width="72" height="6" rx="3" fill="#E5A93B" />
+  <rect x="352" y="340" width="96" height="6" rx="3" fill="#E5A93B" />
+  <rect x="336" y="358" width="128" height="6" rx="3" fill="#F3D085" />
+  <rect x="358" y="378" width="84" height="5" rx="2.5" fill="#E5A93B" />
+
+  <!-- Stilisierte Washi-Wellenlinien -->
+  <g fill="none" stroke="#FDF7E7" stroke-width="2.5" stroke-linecap="round" opacity="0.82">
+    <path d="M 28 336 Q 68 326 108 336 T 188 336 T 268 336" />
+    <path d="M 532 338 Q 572 328 612 338 T 692 338 T 772 338" />
+    <path d="M 58 432 Q 112 420 166 432 T 274 432" />
+    <path d="M 536 436 Q 590 424 644 436 T 752 436" />
+    <path d="M 118 468 Q 178 456 238 468 T 358 468" />
+    <path d="M 454 468 Q 514 456 574 468 T 694 468" />
+  </g>
+
+  <!-- Bengara-Holz-Lancha (Boot) in der Flussmitte -->
+  <g transform="translate(274, 342)">
+    <!-- Bugwelle / Kielwasser -->
+    <path d="M -34 62 Q 40 72 132 66 Q 214 60 288 70" fill="none" stroke="#FDF7E7" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 10 74 Q 98 82 184 74" fill="none" stroke="#E5A93B" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- Passagiere & Bootsführer -->
+    <circle cx="88" cy="24" r="7" fill="#FDF7E7" stroke="#1C2440" stroke-width="2.5" />
+    <path d="M 78 42 Q 88 32 98 42 Z" fill="#E5A93B" stroke="#1C2440" stroke-width="2.5" />
+
+    <circle cx="132" cy="24" r="7" fill="#FDF7E7" stroke="#1C2440" stroke-width="2.5" />
+    <path d="M 122 42 Q 132 32 142 42 Z" fill="#1E5650" stroke="#1C2440" stroke-width="2.5" />
+
+    <circle cx="182" cy="22" r="7" fill="#FDF7E7" stroke="#1C2440" stroke-width="2.5" />
+    <path d="M 171 42 Q 182 30 193 42 Z" fill="#FDF7E7" stroke="#1C2440" stroke-width="2.5" />
+
+    <!-- Sonnendach-Stangen & Baldachin -->
+    <line x1="68" y1="42" x2="68" y2="8" stroke="#1C2440" stroke-width="2.5" />
+    <line x1="158" y1="42" x2="158" y2="8" stroke="#1C2440" stroke-width="2.5" />
+    <path d="M 56 8 L 170 8 L 164 16 L 62 16 Z" fill="#F5EEDB" stroke="#1C2440" stroke-width="2.5" stroke-linejoin="round" />
+
+    <!-- Bootsrumpf (Bengara) -->
+    <path d="M 12 38 L 222 38 L 244 46 L 210 64 L 38 64 L 6 46 Z" fill="#8F2D36" stroke="#1C2440" stroke-width="3" stroke-linejoin="round" />
+    <!-- Zierstreifen (Karashi) -->
+    <path d="M 20 48 L 226 48" stroke="#E5A93B" stroke-width="3.5" stroke-linecap="round" />
+  </g>
+
+  <!-- Siebdruck-Innenrahmen -->
+  <rect x="14" y="14" width="772" height="472" fill="none" stroke="#1C2440" stroke-width="3" />
+
+  <!-- Plakat-Signet unten rechts -->
+  <g transform="translate(556, 434)">
+    <rect x="0" y="0" width="214" height="36" rx="6" fill="#FDF7E7" stroke="#1C2440" stroke-width="2.5" />
+    <text x="107" y="23" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13" font-weight="900" letter-spacing="1.4" fill="#1C2440">RÍO DULCE · LIVINGSTON</text>
+  </g>
+</svg>
